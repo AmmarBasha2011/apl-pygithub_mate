@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pygithub_mate للغة APL
 
 مكتبة pygithub_mate للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pygithub_mate`.
